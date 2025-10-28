@@ -1,0 +1,330 @@
+
+ *{
+   margin: 0;
+   padding: 0;
+}
+body{
+
+}
+nav{
+   
+   width: 12%;
+   display: flex;
+   margin: 40px;
+   
+}
+nav h1{
+   margin: 30px auto;
+}
+.con{
+position: relative;
+top: 150px;
+}
+header{
+   background-image: url(headerbg.png);
+   background-size: cover;
+   text-align: center;
+   height: 600px;
+}
+header h1{
+   font-size: 50px;
+   margin: 40px auto;
+   color: white;
+   font-family: Arial, Helvetica, sans-serif
+   
+}
+header hr{
+   height: 2px;
+   background-color: blue;
+   border: none;
+   margin: 20px auto;
+   width: 30%;
+}
+header p{
+   color: white;
+   font-size: 20px;
+   margin: 20px auto;
+}
+header button{
+   padding: 10px 30px;
+   background: none;
+   border: 1px solid blue;
+   color: white;
+   font-size: 20px;  
+}
+header button:hover{
+   background-color: blue;
+   box-shadow: 10px 10px 10px rgb(102, 102, 101);
+transition: 2s;
+}
+main{
+   width: 100%;
+}
+.frist{
+   text-align: center;
+   margin: 20px auto;
+    
+}
+.frist h1{
+   font-size: 30px;
+   margin-bottom: 20px;
+}
+.frist p{
+   margin: 10px;
+   font-size: 20px;
+   
+}
+.soc{
+   background-color: white;
+   width: 80%;
+   display: flex;
+   margin: 10px auto;
+}
+.soc img:hover{
+   transform: translateY(-30px);
+   transition: 2s;
+   box-shadow: 10px 10px 10px rgb(114, 113, 113);
+}
+.im{
+   
+   width: 20%;
+   margin: 10px auto;
+   justify-content: space-around;
+   text-align: center;
+   
+}
+.ip{
+   
+   width: 20%;
+   margin: 10px auto;
+   justify-content: space-around;
+   text-align: center;
+
+}
+.is{
+   
+   width: 20%;
+   margin: 10px auto;
+   justify-content: space-around;
+   
+   text-align: center;
+}
+
+.o{
+   width: 80%;
+   
+   margin: 10px auto;
+}
+.the{
+   
+   text-align: center;
+   
+}
+.for{
+   width: 80%;
+   margin: 10px auto;
+   
+}
+.fr img{
+padding: 20px;
+}
+.fr1 img{
+padding: 20px;
+}
+.end{
+
+   background-image:linear-gradient(rgba(10, 35, 66, 0.7), rgba(10, 35, 66, 0.7)),url('contactbg.png');
+background-size: cover;
+   background-size: cover;
+   color: white;
+   font-size: 25px;
+   margin-top: 20px;
+   font-family: Arial, Helvetica, sans-serif;
+   background-color: rgb(12, 12, 75);
+   text-align: center;
+   height: 500px;
+   background-color: transparent;
+}
+.aps{
+   padding: 15px;
+   width: 300px;
+   background: none;
+   border: 1px solid white;
+   margin-top: 20px;
+}
+.aps1{
+
+   padding: 80px;
+   width: 300px;
+   background: none;
+   border: 1px solid white;
+   margin-top: 20px;
+}
+.end1{
+   justify-content: space-between;
+   width: 20%;
+   margin: 10px auto;
+   display: flex;
+   
+}
+footer{
+   display: flex;
+   width: 100%;
+}
+footer .r1{
+   width: 80%;
+   text-align: center;
+   
+}
+footer .r2 img{
+   width: 50px;
+   height: 50px;
+   margin: 5px;
+   
+}
+footer .r2{
+   width: 20%;
+   
+   display: flex;
+   justify-content: left;
+   
+}
+.for img:hover{
+
+transform: translateY(-30px);
+box-shadow: 20px 20px 30px rgb(58, 58, 59);
+transition: 2s;
+}
+.end3{
+   width: 20%;
+   background: none;
+   border: 3px solid blue;
+   color: white;
+   height: 30px;
+}
+.end3:hover{
+   background-color: blue;
+   color: white;
+   transition: 2s;
+}
+.dd{
+   font-size: small;
+   position: relative;
+   right: 25%;
+}
+
+
+body {
+  font-family: Arial, sans-serif;
+  overflow-x: hidden;
+}
+
+nav {
+  width: 12%;
+  min-width: 120px;
+}
+
+header {
+  height: 80vh;
+  background-size: cover;
+  background-position: center;
+}
+
+header h1 {
+  font-size: 3vw; 
+}
+
+header p {
+  font-size: 1.2vw;
+}
+
+header button {
+  font-size: 1vw;
+  padding: 0.8vw 2vw;
+}
+
+
+.soc {
+  width: 80%;
+  display: flex;
+  justify-content: space-between;
+  margin: 0 auto;
+  flex-wrap: nowrap; 
+}
+
+.im, .ip, .is {
+  width: 30%; 
+}
+
+.im img, .ip img, .is img {
+  width: 100%;
+  height: auto;
+}
+
+
+footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 90%;
+  margin: auto;
+}
+
+footer .r1 {
+  width: 70%;
+}
+
+footer .r2 {
+  width: 25%;
+  display: flex;
+  justify-content: flex-end;
+}
+
+
+@media (max-width: 1024px) {
+  header h1 {
+    font-size: 4vw;
+  }
+
+  header p {
+    font-size: 1.6vw;
+  }
+
+  header button {
+    font-size: 1.4vw;
+  }
+
+  .soc {
+    width: 90%;
+  }
+
+  .im, .ip, .is {
+    width: 30%;
+  }
+
+  footer {
+    width: 95%;
+  }
+}
+
+@media (max-width: 768px) {
+  header h1 {
+    font-size: 5vw;}
+
+  header p {
+    font-size: 2vw;}
+
+  header button {
+    font-size: 2vw;}
+
+  .soc {
+    gap: 1vw;}
+
+  footer .r1 {
+    width: 65%;
+  }
+
+  footer .r2 {
+    width: 30%;
+  }
+}
